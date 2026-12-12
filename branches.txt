@@ -2,4 +2,5 @@
 master
 nixos-unstable
 nixos-26.05
+nixos-26.11
 nixpkgs-unstable
