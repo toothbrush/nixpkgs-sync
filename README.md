@@ -2,11 +2,11 @@
 
 | Branch | Upstream commit | Last sync | Status |
 |---|---|---|---|
-| `master` | [`614be9fb89b9`](https://github.com/NixOS/nixpkgs/commit/614be9fb89b9628c6b21e758368c4b2a6213451e) | 2026-12-24 18:55 UTC | ✅ |
-| `nixos-unstable` | [`23bf3288d87f`](https://github.com/NixOS/nixpkgs/commit/23bf3288d87fd6d46b0f2ef6e7050b770839f5d6) | 2026-12-24 18:55 UTC | ✅ |
-| `nixos-26.05` | [`d2459b10f99a`](https://github.com/NixOS/nixpkgs/commit/d2459b10f99a84d4807eb2be29a0bb2ff2330323) | 2026-12-24 18:55 UTC | ✅ |
-| `nixos-26.11` | [`a70507a5bf7d`](https://github.com/NixOS/nixpkgs/commit/a70507a5bf7d2cf17e49402ec3da4471a4d2867d) | 2026-12-24 18:55 UTC | ✅ |
-| `nixpkgs-unstable` | [`1e69be93f906`](https://github.com/NixOS/nixpkgs/commit/1e69be93f90631933f1b6cb823bc985c152d2575) | 2026-12-24 18:55 UTC | ✅ |
+| `master` | [`560642858507`](https://github.com/NixOS/nixpkgs/commit/5606428585071069beb163dd1449ae47c02c4309) | 2026-12-25 06:23 UTC | ✅ |
+| `nixos-unstable` | [`23bf3288d87f`](https://github.com/NixOS/nixpkgs/commit/23bf3288d87fd6d46b0f2ef6e7050b770839f5d6) | 2026-12-25 06:23 UTC | ✅ |
+| `nixos-26.05` | [`d2459b10f99a`](https://github.com/NixOS/nixpkgs/commit/d2459b10f99a84d4807eb2be29a0bb2ff2330323) | 2026-12-25 06:23 UTC | ✅ |
+| `nixos-26.11` | [`a70507a5bf7d`](https://github.com/NixOS/nixpkgs/commit/a70507a5bf7d2cf17e49402ec3da4471a4d2867d) | 2026-12-25 06:23 UTC | ✅ |
+| `nixpkgs-unstable` | [`1e69be93f906`](https://github.com/NixOS/nixpkgs/commit/1e69be93f90631933f1b6cb823bc985c152d2575) | 2026-12-25 06:23 UTC | ✅ |
 
 Every 6 hours, this repo mirrors the branches in `branches.txt` from [NixOS/nixpkgs](https://github.com/NixOS/nixpkgs) to [`/et/toothbrush/nixpkgs`](https://entire.io/et/toothbrush/nixpkgs) on Entire, as `upstream/<branch>`.
 
